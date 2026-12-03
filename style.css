@@ -1,0 +1,17 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+body { background: #fef3c7; padding: 20px 12px; }
+header { text-align: center; margin-bottom: 20px; }
+main { max-width: 900px; margin: auto; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 14px 0 30px; }
+.card { background: white; padding: 16px; border-radius: 14px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.08); }
+.card .emoji { font-size: 40px; }
+.card h3 { margin: 10px 0 6px; font-size: 16px; }
+.card button { margin-top: 10px; padding: 10px; width: 100%; border: none; border-radius: 8px; background: #ea580c; color: white; font-weight: bold; cursor: pointer; }
+#cart { background: white; padding: 16px; border-radius: 14px; margin: 12px 0; }
+.cart-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #eee; gap: 10px; }
+.cart-row button { padding: 5px 10px; margin: 0 2px; cursor: pointer; }
+.totals { background: white; padding: 16px; border-radius: 14px; text-align: right; }
+.totals button { margin-top: 10px; padding: 12px 20px; background: #16a34a; color: white; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; }
+dialog { margin: auto; padding: 25px; border: none; border-radius: 14px; max-width: 400px; }
+dialog button { padding: 10px 16px; margin: 10px 5px 0 0; cursor: pointer; }
+@media (max-width: 600px) { .grid { grid-template-columns: repeat(2, 1fr); } }

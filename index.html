@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Archana's Mini Shop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>🛍️Cartify</h1>
+  <h2> Archana's Mini Shop</h2>
+  <p>8 products • Free delivery above ₹500</p>
+</header>
+<main>
+  <h2>Products</h2>
+  <div id="products" class="grid"></div>
+
+  <h2>Your Cart 🛒 (<span id="count">0</span> items)</h2>
+  <div id="cart"></div>
+  <div class="totals">
+    <p>Subtotal: <b id="subtotal">₹0</b></p>
+    <p>Delivery: <b id="delivery">₹0</b></p>
+    <h3>Total: <span id="total">₹0</span></h3>
+    <button id="checkoutBtn">Checkout</button>
+  </div>
+</main>
+
+<dialog id="checkoutDialog">
+  <h2>Order Summary - DEMO ONLY</h2>
+  <p id="orderSummary"></p>
+  <p><b>No payment is taken. This is a demo.</b></p>
+  <button id="closeBtn">Close</button>
+  <button id="confirmBtn">Place Order (Demo)</button>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
